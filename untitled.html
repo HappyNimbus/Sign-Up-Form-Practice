@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class ="image-container" style="background-image: url(doug-bagg-QDgvPd8xT10-unsplash.jpg);">
+
+        <h2>PlantHub</h2>
+    </div>
+
+    <div class='signup-content'>
+    <h1>To Access PlantHub, please sign up</h1>
+    
+    <form action="/my-handling-form-page" method="post">
+        <fieldset>
+            <legend>Sign Up</legend>
+
+            <div  class = "signup-name">
+            <p class="first-name">
+                <label for="name">First Name</label>
+                <input type="text" name="fname" id="fname" required>
+            </p>
+            <p class="last-name">
+                <label for="name">Last Name</label>
+                <input type="text" name="lname" id="lname" required>
+            </p>
+            </div>
+            <div class="signup-contact-info">
+            <p class="email">
+                <label for="mail">Email</label>
+                <input type="email" name="mail" id="mail" required>
+            </p>
+            <p class="pn">
+                <label for="phone_number">Phone Number</label>
+                <input type="text" name="pn" id="pn" required>
+            </p>
+            </div>
+            <div class="signup-passwords">
+            <p class="password">
+                <label for="password">Password</label>
+                <input type="password" name="pass" id="pass" required minlength="5">
+            </p>
+            <p class="c-password">
+                <label for="confirm_password">Confirm Password</label>
+                <input type="password" name="c_pass" id="c_pass" required minlength="5">
+            </p>
+            </div>
+        </fieldset>
+
+        
+    <p class="button">
+        <button type="submit">Create Account</button>
+    </p>
+    </form>
+    <h4>
+        Already have an account? <a href="">Log In</a>
+    </h4>
+    </div>
+
+</body>
+</html>
